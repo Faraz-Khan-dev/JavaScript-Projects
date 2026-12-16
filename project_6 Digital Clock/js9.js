@@ -12,12 +12,12 @@ function updateClock(){
 
     if (h>=12){
         if(h>12){
-        h=h-12       // if h=13 then it will become 1 and so om
+        h=h-12       
     }   
         ampm="PM"
     }
 
-h= h<10 ? "0" + h : h       // here ? means use this  ,    and : means otherwise  (means it will write 01,02,03 .... till 09)
+h= h<10 ? "0" + h : h       
 m= m<10 ? "0" + m : m       
 s= s<10 ? "0" + s : s       
 

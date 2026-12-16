@@ -10,5 +10,5 @@ updateCounter()
 function updateCounter(){
     totalChar.innerText=textareaEl.value.length
     remainingChar.innerText=textareaEl.getAttribute("maxlength")- textareaEl.value.length
-    // remainingChar.innerText=textareaEl.getAttribute("maxlength")- totalChar.innerText
+    
 }

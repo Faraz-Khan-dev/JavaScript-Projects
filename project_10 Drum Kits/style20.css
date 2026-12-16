@@ -28,7 +28,7 @@ h1{
     border: none;
     margin: 10px;
     font-size: 30px;
-    min-width: 200px;   /* jese kuch alfaz k letters kam hai to wo kam jagha lete hai is ki waja se sub ki space same hojaegi */
+    min-width: 200px;   
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,.3);
     background-image: url("images/Kick.webp");

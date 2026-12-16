@@ -9,7 +9,7 @@ const cityInputEl=document.getElementById("city-input")
 const formEl=document.querySelector("form")
 
 formEl.addEventListener("submit",(event)=>{
-    event.preventDefault()    // jub hum submit button per click karenge to form me automatically page refresh hota hai to iski waja se refresh nahi hoga
+    event.preventDefault()    
     const cityValue = cityInputEl.value
     getWeatherData(cityValue)
 })
@@ -17,14 +17,14 @@ formEl.addEventListener("submit",(event)=>{
 
 async function getWeatherData(cityValue){
     try {
-        const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cityValue}&appid=${apiKey}&units=metric`) // ? query k lye use hota hai for more details    10 projects   video  1:21:00
+        const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cityValue}&appid=${apiKey}&units=metric`) 
         if(!response.ok){
             throw new Error("Network Response was not OK")
         }
 
-        const data = await response.json()   // ye hamare response ko json me tabdeel krdega aur ye zaroori hai
+        const data = await response.json()   
 
-        // console.log(data);    // agr browser me kisi city ka name lika aur get weather per click kare to hamare paas waha bohut sare values ayengi usme cod ki value agr 200 hai to matlab response ok hai agr 404 hai to mtlab response nahi aya
+        
         
          const temperature = Math.round(data.main.temp)
          

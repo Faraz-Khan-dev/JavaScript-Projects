@@ -8,7 +8,7 @@ align-items: center;
 }
 
 .input{
-/* below  visibility: hidden;   will hide our contetnt inside input class*/
+
 visibility: hidden;  
 
 }
@@ -35,18 +35,17 @@ animation: toggleOff .5s forwards;
 }
 
 
-/* .input:checked means if input is checked then the code in {} will activate 
-    and it's necessary that .label is immediately write after .input if there anythings like(div,btn,span) the below will not work  */
+
 .input:checked + .label{
 background-color: white;
 
 }
 
 .input:checked + .label .circle{
-    /* if we did'nt write forwards the animation will automaticaaly goes backward when it completely forwards */
+   
 animation: toggleOn .4s linear forwards;
 background-color: black;
-/* left: 42px; */
+
 
 }
 
@@ -58,9 +57,7 @@ background-color: black;
         transform: translateX(0);
     }
     100%{
-        /* 40px because our label's width is 80px and our circle width is 34px and we give left to circle 3px which means our circle 
-           is 37px so 80-37=43 and when our circle moves twords right it will have 3px gap from right=side because we give 40px
-            at 100% not 43px  */
+       
         transform: translateX(40px);
     }
 

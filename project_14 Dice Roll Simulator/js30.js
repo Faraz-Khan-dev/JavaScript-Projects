@@ -7,11 +7,11 @@ let historyList= []
 
 
 function rolldice(){
-    const rollResult= Math.floor(Math.random() * 6) + 1   // +1 isliye kiya hai k Math.floor lower number tk jata hai e.g 5 tak isliye
+    const rollResult= Math.floor(Math.random() * 6) + 1   
     
     const dieface = getDiceFace(rollResult)
 
-    diceEl.innerHTML = dieface;    // iski waja se hame different dices milenge 6 me se 
+    diceEl.innerHTML = dieface;     
     historyList.push(rollResult)
 
     updateRoleHistory();

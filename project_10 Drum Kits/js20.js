@@ -4,10 +4,10 @@ const containerEl=document.querySelector(".container")
 kits.forEach(kit=>{
     const btnEl = document.createElement("button");
     btnEl.classList.add("btn")
-    btnEl.innerText = kit            // kit yaha per 4 bar chale ga QK kits(array) me 4 elements hai
+    btnEl.innerText = kit            
 
 
-     if(kit.slice(0,1) == "k")       // OR  if (kit === "kick")      
+     if(kit.slice(0,1) == "k")        
         {
       btnEl.style.backgroundImage = "url(images/" + kit + ".webp)"   
       }
@@ -26,9 +26,9 @@ kits.forEach(kit=>{
     window.addEventListener("keydown", (event)=>{
         if(event.key == kit.slice(0,1)){
             audioEl.play()
-            btnEl.style.transform= "scale(.9)"       //animation hoga jub keyword press karenge
+            btnEl.style.transform= "scale(.9)"       
             setTimeout(()=>{
-                btnEl.style.transform= "scale(1)"    // animation reverse hojaega apni asal halat me ajaega 
+                btnEl.style.transform= "scale(1)"    
             },100)
         }
     })

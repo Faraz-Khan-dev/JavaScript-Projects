@@ -8,7 +8,7 @@ function CalculateAge(){
  const birthdayValue=birthdayEl.value
 
 const birthdaydate=new Date(birthdayValue)
-// console.log(birthdaydate.getFullYear());
+
 
 
 if(birthdayValue==""){

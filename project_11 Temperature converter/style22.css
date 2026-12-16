@@ -4,13 +4,13 @@ body{
     justify-content: center;
     align-items: center;
     background: linear-gradient(to left bottom, lightgreen, lightblue);
-    min-height: 100vh;     /*  OR height */
+    min-height: 100vh;     
     font-family: monospace;
     color: darkcyan;
 }
 
 .container{
-    background: rgba(255,255,255,.3);    /* ye hame aik box dedega */
+    background: rgba(255,255,255,.3);    
     padding: 20px ;
     box-shadow: 0 4px 10px rgba(0,0,0,.3);
     border-radius: 10px;
@@ -37,8 +37,8 @@ body{
     width: 220px;
     font-family: monospace;
     padding: 5px;
-    float: right;    /* ye hamare text field ko left side pe kardega */
-    outline: none;   /* jb hum text field pe click krte hai to outline (black) ko remove krdega */
+    float: right;    
+    outline: none;   
     background: rgba(255,255,255,.3);
     border-color: rgba(255,255,255,.5);
     color: darkgreen;
@@ -46,6 +46,6 @@ body{
 
 }
 
-.input::placeholder{         /* input k andar placeholder ko aese hi design karenge */
+.input::placeholder{         
     color: darkgray;
 }

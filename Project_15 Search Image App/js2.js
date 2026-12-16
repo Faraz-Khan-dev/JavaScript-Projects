@@ -26,7 +26,7 @@ async function searchImages(){
     const imageWrapper = document.createElement("div")
     imageWrapper.classList.add("search-result")
     const image = document.createElement("img")
-    image.src = result.urls.small                    // ye urls.small api k andar hai isliye
+    image.src = result.urls.small                    
     image.alt = result.alt_descriprion;
 
     const imageLink = document.createElement("a")
@@ -56,7 +56,7 @@ async function searchImages(){
 
 
 formEl.addEventListener("submit", (event)=>{
-    event.preventDefault()      // jub hum form submit karenge to page automatic refresh hojata hai to ye usko rokta hai
+    event.preventDefault()      
     searchImages();
 
 })

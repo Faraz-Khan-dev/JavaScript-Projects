@@ -4,11 +4,11 @@ const kelvinEl=document.getElementById("kelvin")
 
 
  function calculateTemp(event){
- const currentValue = +event.target.value   // start me + ka matlab hai ye hame number dega string nahi QK by default wo value string hoti hai unput wali(html)
-                                           // event.target.value      ye hame html k input se value dedega
+ const currentValue = +event.target.value   
+                                           
 switch (event.target.name) {
     case "celcius":
-        kelvinEl.value = (currentValue + 273.32).toFixed(2)            // . ka baad 2 numbers dega maximum
+        kelvinEl.value = (currentValue + 273.32).toFixed(2)            
         fehrenheitEl.value = (currentValue * 1.8 + 32).toFixed(2)
         break;
     case "fehrenheit":

@@ -16,7 +16,7 @@ text-align: center;
 margin: 10px;
 border-radius: 10px;
 box-shadow: 0 4px 8px rgba(0, 0, 0, .5);
-/* below we set  width, heigth   because when we reload a page a box of 300,300 will appear after reloading with bgc lightgray     */
+
 background-color: lightgray;
 width: 300px;
 width: 300px;
@@ -31,7 +31,7 @@ color: white;
 border-radius: 5px;
 box-shadow: 0 4px 8px rgba(0, 0, 0,.5);
 
-/* cursor pointer means when we hover on button our mouse shape will change to hand type  */
+
 cursor: pointer;
 
 }

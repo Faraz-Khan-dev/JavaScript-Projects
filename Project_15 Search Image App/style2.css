@@ -63,12 +63,12 @@ form{
     width: 30%;
     border-radius: 5px;
     box-shadow: 0 0 5px rgba(0,0,0,.2);
-    overflow: hidden;        /* iski waja se pic per  border-radius: 5px; apply hojaega QK pic boreder radius ko overflow kr raha ta  */
+    overflow: hidden;        
 
 }
 
 .search-result:hover img{
-    transform: scale(1.05);/* jb hum pic pe hover karenge to pic thori upscale hojaegii  */
+    transform: scale(1.05);
 }
 
 
@@ -103,7 +103,7 @@ form{
     border-radius: 5px;
     cursor: pointer;
     transition: background-color .3s ease-in-out;
-    display: none;    /* start me hamara button visible nahi hoga jub hum search me images search karenge pehle baar us k baad button visible hoga */
+    display: none;    
 }
 
 #show-more-button:hover{

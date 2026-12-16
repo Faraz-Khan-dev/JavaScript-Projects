@@ -11,7 +11,7 @@ body{
 }
 
 h2{
-    font-size: 2rem;  /*  1rem = 14px */
+    font-size: 2rem; 
     color: aliceblue;
 }
 
@@ -25,13 +25,13 @@ h2{
     background: rgb(255,255,255,.2);
     border-radius: 10px;
     padding: 15px;
-    filter: grayscale();  /* ye isliye k jub hum emoji pe hover nahi karenge to uska color gray rahega */
+    filter: grayscale();  
     transition: filter .2s ease-in-out;
     cursor: pointer;
 }
 
 .btn:hover{
-    filter: grayscale(0);   /* jub hum emoji pe hover karenge to wo apne asal color per chala jaega */
+    filter: grayscale(0);   
 }
 
 .emoji-name{
