@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: salmon;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h2{
+    font-size: 2rem;  /*  1rem = 14px */
+    color: aliceblue;
+}
+
+.section{
+    text-align: center;
+}
+
+.btn{
+    font-size: 5rem;
+    border: none;
+    background: rgb(255,255,255,.2);
+    border-radius: 10px;
+    padding: 15px;
+    filter: grayscale();  /* ye isliye k jub hum emoji pe hover nahi karenge to uska color gray rahega */
+    transition: filter .2s ease-in-out;
+    cursor: pointer;
+}
+
+.btn:hover{
+    filter: grayscale(0);   /* jub hum emoji pe hover karenge to wo apne asal color per chala jaega */
+}
+
+.emoji-name{
+    font-weight: 600;
+    color: darkblue;
+
+}

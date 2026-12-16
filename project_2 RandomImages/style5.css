@@ -1,0 +1,47 @@
+body{
+margin: 0;
+display: flex;
+flex-direction: column;
+align-items: center;
+background-color: brown;
+}
+
+.img-container{
+text-align: center;
+
+
+}
+
+.img-container img{
+margin: 10px;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, .5);
+/* below we set  width, heigth   because when we reload a page a box of 300,300 will appear after reloading with bgc lightgray     */
+background-color: lightgray;
+width: 300px;
+width: 300px;
+}
+
+.btn{
+background-color: slateblue;
+border: none;
+padding: 10px 20px;
+margin: 20px;
+color: white;
+border-radius: 5px;
+box-shadow: 0 4px 8px rgba(0, 0, 0,.5);
+
+/* cursor pointer means when we hover on button our mouse shape will change to hand type  */
+cursor: pointer;
+
+}
+
+.btn:hover{
+opacity: 0.9;
+
+}
+
+
+
+
+
